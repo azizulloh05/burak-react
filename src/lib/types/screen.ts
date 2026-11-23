@@ -1,13 +1,15 @@
 /** REACT APP STATE */
 
-import { Member } from './member'
-import { Product } from './product'
+import { Member } from './member';
+import { Product } from './product';
+import { Order } from './order';
 
 export interface AppRootState {
 	homePage: HomePageState
 	productsPage: ProductsPageState
+	ordersPage: OrdersPageState
 }
-
+	
 /** HOME PAGE */
 export interface HomePageState {
 	popularDishes: Product[]
@@ -16,6 +18,7 @@ export interface HomePageState {
 }
 
 /** PRODUCTS PAGE */
+
 export interface ProductsPageState {
 	restaurant: Member | null
 	chosenProduct: Product | null
@@ -23,3 +26,8 @@ export interface ProductsPageState {
 }
 
 /** ORDERS PAGE */
+export interface OrdersPageState {
+  pausedOrders: Order[];
+  processOrders: Order[];
+  finishedOrders: Order[];
+}
