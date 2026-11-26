@@ -41,7 +41,7 @@ class MemberService {
     }
   }
 
-  public async sigup(input: MemberInput): Promise<Member> {
+  public async signup(input: MemberInput): Promise<Member> {
     try {
       let url = this.path + "/member/signup";
       const result = await axios.post(url, input, { withCredentials: true });

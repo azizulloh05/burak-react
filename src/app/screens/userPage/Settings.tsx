@@ -11,7 +11,7 @@ import {
   sweetTopSmallSuccessAlert,
 } from "../../../lib/sweetAlert";
 import { Message } from "@mui/icons-material";
-import { Messages, serverApi } from "../../../lib/config";
+import { Message as Messages, serverApi } from "../../../lib/config";
 import MemberService from "../../services/MemberService";
 
 export function Settings() {
